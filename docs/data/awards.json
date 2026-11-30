@@ -3,7 +3,7 @@
   "source_urls": [
     "https://www.gebiz.gov.sg/rss/Professional_Services-CREATE_AWD_FEED.xml"
   ],
-  "generated_at": "2026-11-29T17:46:09Z",
+  "generated_at": "2026-11-30T00:07:20Z",
   "record_count": 340,
   "records": [
     {
@@ -7580,7 +7580,7 @@
       "award_summary": "There is no RSS feed available for this procurement category.",
       "awarded_at": null,
       "first_seen_at": "2026-09-07T04:15:45Z",
-      "last_seen_at": "2026-11-29T17:46:09Z",
+      "last_seen_at": "2026-11-30T00:07:20Z",
       "legal_relevance_score": 0,
       "relevance_score": 0,
       "relevance": "low",
