@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-08T18:16:00Z",
+  "generated_at": "2026-12-09T03:46:05Z",
   "sources": [
     {
       "key": "gebiz",
       "name": "GeBIZ",
       "status": "ok",
-      "record_count": 13,
+      "record_count": 15,
       "url": "https://www.gebiz.gov.sg/rss/Professional_Services-CREATE_BO_FEED.xml"
     },
     {
@@ -27,7 +27,7 @@
       "key": "nkf",
       "name": "National Kidney Foundation",
       "status": "ok",
-      "record_count": 9,
+      "record_count": 10,
       "url": "https://nkfs.org/tender/request-for-information/request-for-proposals/"
     },
     {
