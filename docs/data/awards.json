@@ -3,9 +3,31 @@
   "source_urls": [
     "https://www.gebiz.gov.sg/rss/Professional_Services-CREATE_AWD_FEED.xml"
   ],
-  "generated_at": "2026-12-28T01:01:47Z",
-  "record_count": 480,
+  "generated_at": "2026-12-28T11:20:24Z",
+  "record_count": 481,
   "records": [
+    {
+      "id": "NEA000ETQ26000131",
+      "kind": "award",
+      "source": "GeBIZ",
+      "source_key": "gebiz",
+      "title": "Provision of As-Built Height Declaration, Visual Screening Inspection Services and Authority submission services for the Claims & Registration Office (C&RO) at Choa Chu Kang Cemetery (NEA000ETQ26000131)",
+      "tender_url": "https://www.gebiz.gov.sg/ptn/opportunity/opportunityDetails.xhtml?code=NEA000ETQ26000131&status=AWARDED&type=TQ&OPPORTUNITY_ID=1000000000000564987&origin=rss",
+      "source_url": "https://www.gebiz.gov.sg/rss/Professional_Services-CREATE_AWD_FEED.xml",
+      "url": "https://www.gebiz.gov.sg/ptn/opportunity/opportunityDetails.xhtml?code=NEA000ETQ26000131&status=AWARDED&type=TQ&OPPORTUNITY_ID=1000000000000564987&origin=rss",
+      "award_summary": "CMP CONSULTANTS PRIVATE LIMITED - SGD 24300",
+      "awarded_at": "2027-12-27T16:00:00Z",
+      "first_seen_at": "2026-12-28T11:20:24Z",
+      "last_seen_at": "2026-12-28T11:20:24Z",
+      "legal_relevance_score": 0,
+      "relevance_score": 0,
+      "relevance": "low",
+      "healthcare_relevance_score": 0,
+      "sector": "Other",
+      "practice_areas": [],
+      "score_reasons": [],
+      "healthcare_reasons": []
+    },
     {
       "id": "ACR000ETQ26000007",
       "kind": "award",

@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-28T01:01:47Z",
+  "generated_at": "2026-12-28T11:20:24Z",
   "sources": [
     {
       "key": "gebiz",
       "name": "GeBIZ",
       "status": "ok",
-      "record_count": 1,
+      "record_count": 2,
       "url": "https://www.gebiz.gov.sg/rss/Professional_Services-CREATE_BO_FEED.xml"
     },
     {
